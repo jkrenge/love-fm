@@ -1,0 +1,537 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1D3623260D0F684500981E51 /* Love_fmAppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 1D3623250D0F684500981E51 /* Love_fmAppDelegate.m */; };
+		1D60589B0D05DD56006BFB54 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 29B97316FDCFA39411CA2CEA /* main.m */; };
+		1D60589F0D05DD5A006BFB54 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1D30AB110D05D00D00671497 /* Foundation.framework */; };
+		1DF5F4E00D08C38300B7A737 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1DF5F4DF0D08C38300B7A737 /* UIKit.framework */; };
+		280E754D0DD40C5E005A515E /* FlipsideView.xib in Resources */ = {isa = PBXBuildFile; fileRef = 280E754A0DD40C5E005A515E /* FlipsideView.xib */; };
+		280E754E0DD40C5E005A515E /* MainView.xib in Resources */ = {isa = PBXBuildFile; fileRef = 280E754B0DD40C5E005A515E /* MainView.xib */; };
+		280E754F0DD40C5E005A515E /* MainWindow.xib in Resources */ = {isa = PBXBuildFile; fileRef = 280E754C0DD40C5E005A515E /* MainWindow.xib */; };
+		28193033112F806B00ECF9B4 /* Love_fm.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 28193032112F806B00ECF9B4 /* Love_fm.xcdatamodeld */; };
+		2880DEA310926BF800CC57B2 /* CoreData.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2880DEA210926BF800CC57B2 /* CoreData.framework */; };
+		288765590DF743DE002DB57D /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 288765580DF743DE002DB57D /* CoreGraphics.framework */; };
+		289233AE0DB2D0DB0083E9F9 /* MainViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 289233A90DB2D0DB0083E9F9 /* MainViewController.m */; };
+		289233B00DB2D0DB0083E9F9 /* FlipsideViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 289233AD0DB2D0DB0083E9F9 /* FlipsideViewController.m */; };
+		B92B09AB131311CF00331A1B /* InfoParser.m in Sources */ = {isa = PBXBuildFile; fileRef = B92B09AA131311CF00331A1B /* InfoParser.m */; };
+		B93BFE271308782500DC2780 /* ASIAuthenticationDialog.m in Sources */ = {isa = PBXBuildFile; fileRef = B93BFE121308782500DC2780 /* ASIAuthenticationDialog.m */; };
+		B93BFE281308782500DC2780 /* ASIDataCompressor.m in Sources */ = {isa = PBXBuildFile; fileRef = B93BFE151308782500DC2780 /* ASIDataCompressor.m */; };
+		B93BFE291308782500DC2780 /* ASIDataDecompressor.m in Sources */ = {isa = PBXBuildFile; fileRef = B93BFE171308782500DC2780 /* ASIDataDecompressor.m */; };
+		B93BFE2A1308782500DC2780 /* ASIDownloadCache.m in Sources */ = {isa = PBXBuildFile; fileRef = B93BFE191308782500DC2780 /* ASIDownloadCache.m */; };
+		B93BFE2B1308782500DC2780 /* ASIFormDataRequest.m in Sources */ = {isa = PBXBuildFile; fileRef = B93BFE1B1308782500DC2780 /* ASIFormDataRequest.m */; };
+		B93BFE2C1308782500DC2780 /* ASIHTTPRequest.m in Sources */ = {isa = PBXBuildFile; fileRef = B93BFE1D1308782500DC2780 /* ASIHTTPRequest.m */; };
+		B93BFE2D1308782500DC2780 /* ASIInputStream.m in Sources */ = {isa = PBXBuildFile; fileRef = B93BFE211308782500DC2780 /* ASIInputStream.m */; };
+		B93BFE2E1308782500DC2780 /* ASINetworkQueue.m in Sources */ = {isa = PBXBuildFile; fileRef = B93BFE231308782500DC2780 /* ASINetworkQueue.m */; };
+		B93BFE2F1308782500DC2780 /* ASIWebPageRequest.m in Sources */ = {isa = PBXBuildFile; fileRef = B93BFE261308782500DC2780 /* ASIWebPageRequest.m */; };
+		B93BFE31130878C400DC2780 /* CFNetwork.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B93BFE30130878C400DC2780 /* CFNetwork.framework */; };
+		B93BFE35130878DC00DC2780 /* MobileCoreServices.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B93BFE34130878DC00DC2780 /* MobileCoreServices.framework */; };
+		B93BFE37130878DC00DC2780 /* SystemConfiguration.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B93BFE36130878DC00DC2780 /* SystemConfiguration.framework */; };
+		B93BFE3D130878E400DC2780 /* libz.1.2.3.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = B93BFE3C130878E400DC2780 /* libz.1.2.3.dylib */; };
+		B93BFE4C130879B400DC2780 /* Reachability.m in Sources */ = {isa = PBXBuildFile; fileRef = B93BFE4B130879B400DC2780 /* Reachability.m */; };
+		B93BFE6313087A1900DC2780 /* libxml2.2.7.3.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = B93BFE6213087A1900DC2780 /* libxml2.2.7.3.dylib */; };
+		B945B4FD131A935C007E59B9 /* EGOImageView.m in Sources */ = {isa = PBXBuildFile; fileRef = B945B4FC131A935C007E59B9 /* EGOImageView.m */; };
+		B945B502131A936F007E59B9 /* EGOImageLoader.m in Sources */ = {isa = PBXBuildFile; fileRef = B945B4FF131A936F007E59B9 /* EGOImageLoader.m */; };
+		B945B503131A936F007E59B9 /* EGOImageLoadConnection.m in Sources */ = {isa = PBXBuildFile; fileRef = B945B501131A936F007E59B9 /* EGOImageLoadConnection.m */; };
+		B945B50B131A941D007E59B9 /* EGOCache.m in Sources */ = {isa = PBXBuildFile; fileRef = B945B509131A941D007E59B9 /* EGOCache.m */; };
+		B945B55E131A9890007E59B9 /* empty.png in Resources */ = {isa = PBXBuildFile; fileRef = B945B55D131A9890007E59B9 /* empty.png */; };
+		B945B59C131A9E5F007E59B9 /* btn_love.png in Resources */ = {isa = PBXBuildFile; fileRef = B945B59A131A9E5F007E59B9 /* btn_love.png */; };
+		B945B59D131A9E5F007E59B9 /* btn_refresh.png in Resources */ = {isa = PBXBuildFile; fileRef = B945B59B131A9E5F007E59B9 /* btn_refresh.png */; };
+		B945B5B7131A9FBD007E59B9 /* GlobalVariables.m in Sources */ = {isa = PBXBuildFile; fileRef = B945B5B6131A9FBD007E59B9 /* GlobalVariables.m */; };
+		B945B64F131AAEB0007E59B9 /* Utilities.m in Sources */ = {isa = PBXBuildFile; fileRef = B945B64E131AAEB0007E59B9 /* Utilities.m */; };
+		B9BE0978130B292600DA9B1B /* TrackParser.m in Sources */ = {isa = PBXBuildFile; fileRef = B9BE0977130B292600DA9B1B /* TrackParser.m */; };
+		B9BE09C5130B2FE300DA9B1B /* LastFMTrack.m in Sources */ = {isa = PBXBuildFile; fileRef = B9BE09C4130B2FE300DA9B1B /* LastFMTrack.m */; };
+		B9CC67DE1322F09A00CBAEA5 /* MBProgressHUD.m in Sources */ = {isa = PBXBuildFile; fileRef = B9CC67DD1322F09A00CBAEA5 /* MBProgressHUD.m */; };
+		B9CC68931323030C00CBAEA5 /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = B9CC68921323030C00CBAEA5 /* Icon.png */; };
+		B9CC68A2132304E600CBAEA5 /* BackgroundFlip.png in Resources */ = {isa = PBXBuildFile; fileRef = B9CC68A1132304E600CBAEA5 /* BackgroundFlip.png */; };
+		B9CC68A51323066E00CBAEA5 /* btn_login.png in Resources */ = {isa = PBXBuildFile; fileRef = B9CC68A41323066E00CBAEA5 /* btn_login.png */; };
+		B9E45B31131073DA00DCA284 /* Background.png in Resources */ = {isa = PBXBuildFile; fileRef = B9E45B30131073DA00DCA284 /* Background.png */; };
+		B9E45B33131073E100DCA284 /* Background@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = B9E45B32131073E100DCA284 /* Background@2x.png */; };
+		B9E45B7D13107BB900DCA284 /* CD_below.png in Resources */ = {isa = PBXBuildFile; fileRef = B9E45B7A13107BB900DCA284 /* CD_below.png */; };
+		B9E45B7F13107BB900DCA284 /* CD_overlay.png in Resources */ = {isa = PBXBuildFile; fileRef = B9E45B7C13107BB900DCA284 /* CD_overlay.png */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1D30AB110D05D00D00671497 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+		1D3623240D0F684500981E51 /* Love_fmAppDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Love_fmAppDelegate.h; sourceTree = "<group>"; };
+		1D3623250D0F684500981E51 /* Love_fmAppDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Love_fmAppDelegate.m; sourceTree = "<group>"; };
+		1D6058910D05DD3D006BFB54 /* Love.fm.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Love.fm.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1DF5F4DF0D08C38300B7A737 /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
+		280E754A0DD40C5E005A515E /* FlipsideView.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = FlipsideView.xib; sourceTree = "<group>"; };
+		280E754B0DD40C5E005A515E /* MainView.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = MainView.xib; sourceTree = "<group>"; };
+		280E754C0DD40C5E005A515E /* MainWindow.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = MainWindow.xib; sourceTree = "<group>"; };
+		2880DEA010926BE500CC57B2 /* Love_fm.xcdatamodel */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = wrapper.xcdatamodel; path = Love_fm.xcdatamodel; sourceTree = "<group>"; };
+		2880DEA210926BF800CC57B2 /* CoreData.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreData.framework; path = System/Library/Frameworks/CoreData.framework; sourceTree = SDKROOT; };
+		288765580DF743DE002DB57D /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = System/Library/Frameworks/CoreGraphics.framework; sourceTree = SDKROOT; };
+		289233A80DB2D0DB0083E9F9 /* MainViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = MainViewController.h; path = Classes/MainViewController.h; sourceTree = "<group>"; };
+		289233A90DB2D0DB0083E9F9 /* MainViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = MainViewController.m; path = Classes/MainViewController.m; sourceTree = "<group>"; };
+		289233AC0DB2D0DB0083E9F9 /* FlipsideViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = FlipsideViewController.h; path = Classes/FlipsideViewController.h; sourceTree = "<group>"; };
+		289233AD0DB2D0DB0083E9F9 /* FlipsideViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = FlipsideViewController.m; path = Classes/FlipsideViewController.m; sourceTree = "<group>"; };
+		29B97316FDCFA39411CA2CEA /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		32CA4F630368D1EE00C91783 /* Love_fm_Prefix.pch */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Love_fm_Prefix.pch; sourceTree = "<group>"; };
+		8D1107310486CEB800E47090 /* Love_fm-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "Love_fm-Info.plist"; plistStructureDefinitionIdentifier = "com.apple.xcode.plist.structure-definition.iphone.info-plist"; sourceTree = "<group>"; };
+		B92B09A9131311CF00331A1B /* InfoParser.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = InfoParser.h; sourceTree = "<group>"; };
+		B92B09AA131311CF00331A1B /* InfoParser.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = InfoParser.m; sourceTree = "<group>"; };
+		B93BFE111308782500DC2780 /* ASIAuthenticationDialog.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ASIAuthenticationDialog.h; sourceTree = "<group>"; };
+		B93BFE121308782500DC2780 /* ASIAuthenticationDialog.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ASIAuthenticationDialog.m; sourceTree = "<group>"; };
+		B93BFE131308782500DC2780 /* ASICacheDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ASICacheDelegate.h; sourceTree = "<group>"; };
+		B93BFE141308782500DC2780 /* ASIDataCompressor.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ASIDataCompressor.h; sourceTree = "<group>"; };
+		B93BFE151308782500DC2780 /* ASIDataCompressor.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ASIDataCompressor.m; sourceTree = "<group>"; };
+		B93BFE161308782500DC2780 /* ASIDataDecompressor.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ASIDataDecompressor.h; sourceTree = "<group>"; };
+		B93BFE171308782500DC2780 /* ASIDataDecompressor.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ASIDataDecompressor.m; sourceTree = "<group>"; };
+		B93BFE181308782500DC2780 /* ASIDownloadCache.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ASIDownloadCache.h; sourceTree = "<group>"; };
+		B93BFE191308782500DC2780 /* ASIDownloadCache.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ASIDownloadCache.m; sourceTree = "<group>"; };
+		B93BFE1A1308782500DC2780 /* ASIFormDataRequest.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ASIFormDataRequest.h; sourceTree = "<group>"; };
+		B93BFE1B1308782500DC2780 /* ASIFormDataRequest.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ASIFormDataRequest.m; sourceTree = "<group>"; };
+		B93BFE1C1308782500DC2780 /* ASIHTTPRequest.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ASIHTTPRequest.h; sourceTree = "<group>"; };
+		B93BFE1D1308782500DC2780 /* ASIHTTPRequest.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ASIHTTPRequest.m; sourceTree = "<group>"; };
+		B93BFE1E1308782500DC2780 /* ASIHTTPRequestConfig.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ASIHTTPRequestConfig.h; sourceTree = "<group>"; };
+		B93BFE1F1308782500DC2780 /* ASIHTTPRequestDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ASIHTTPRequestDelegate.h; sourceTree = "<group>"; };
+		B93BFE201308782500DC2780 /* ASIInputStream.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ASIInputStream.h; sourceTree = "<group>"; };
+		B93BFE211308782500DC2780 /* ASIInputStream.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ASIInputStream.m; sourceTree = "<group>"; };
+		B93BFE221308782500DC2780 /* ASINetworkQueue.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ASINetworkQueue.h; sourceTree = "<group>"; };
+		B93BFE231308782500DC2780 /* ASINetworkQueue.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ASINetworkQueue.m; sourceTree = "<group>"; };
+		B93BFE241308782500DC2780 /* ASIProgressDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ASIProgressDelegate.h; sourceTree = "<group>"; };
+		B93BFE251308782500DC2780 /* ASIWebPageRequest.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ASIWebPageRequest.h; sourceTree = "<group>"; };
+		B93BFE261308782500DC2780 /* ASIWebPageRequest.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ASIWebPageRequest.m; sourceTree = "<group>"; };
+		B93BFE30130878C400DC2780 /* CFNetwork.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CFNetwork.framework; path = System/Library/Frameworks/CFNetwork.framework; sourceTree = SDKROOT; };
+		B93BFE34130878DC00DC2780 /* MobileCoreServices.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MobileCoreServices.framework; path = System/Library/Frameworks/MobileCoreServices.framework; sourceTree = SDKROOT; };
+		B93BFE36130878DC00DC2780 /* SystemConfiguration.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SystemConfiguration.framework; path = System/Library/Frameworks/SystemConfiguration.framework; sourceTree = SDKROOT; };
+		B93BFE3C130878E400DC2780 /* libz.1.2.3.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libz.1.2.3.dylib; path = usr/lib/libz.1.2.3.dylib; sourceTree = SDKROOT; };
+		B93BFE4A130879B400DC2780 /* Reachability.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = Reachability.h; path = External/Reachability/Reachability.h; sourceTree = "<group>"; };
+		B93BFE4B130879B400DC2780 /* Reachability.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = Reachability.m; path = External/Reachability/Reachability.m; sourceTree = "<group>"; };
+		B93BFE6213087A1900DC2780 /* libxml2.2.7.3.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libxml2.2.7.3.dylib; path = usr/lib/libxml2.2.7.3.dylib; sourceTree = SDKROOT; };
+		B945B4FB131A935C007E59B9 /* EGOImageView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = EGOImageView.h; sourceTree = "<group>"; };
+		B945B4FC131A935C007E59B9 /* EGOImageView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = EGOImageView.m; sourceTree = "<group>"; };
+		B945B4FE131A936F007E59B9 /* EGOImageLoader.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = EGOImageLoader.h; sourceTree = "<group>"; };
+		B945B4FF131A936F007E59B9 /* EGOImageLoader.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = EGOImageLoader.m; sourceTree = "<group>"; };
+		B945B500131A936F007E59B9 /* EGOImageLoadConnection.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = EGOImageLoadConnection.h; sourceTree = "<group>"; };
+		B945B501131A936F007E59B9 /* EGOImageLoadConnection.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = EGOImageLoadConnection.m; sourceTree = "<group>"; };
+		B945B509131A941D007E59B9 /* EGOCache.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = EGOCache.m; sourceTree = "<group>"; };
+		B945B50A131A941D007E59B9 /* EGOCache.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = EGOCache.h; sourceTree = "<group>"; };
+		B945B55D131A9890007E59B9 /* empty.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = empty.png; sourceTree = "<group>"; };
+		B945B59A131A9E5F007E59B9 /* btn_love.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = btn_love.png; sourceTree = "<group>"; };
+		B945B59B131A9E5F007E59B9 /* btn_refresh.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = btn_refresh.png; sourceTree = "<group>"; };
+		B945B5B5131A9FBD007E59B9 /* GlobalVariables.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GlobalVariables.h; sourceTree = "<group>"; };
+		B945B5B6131A9FBD007E59B9 /* GlobalVariables.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GlobalVariables.m; sourceTree = "<group>"; };
+		B945B64D131AAEB0007E59B9 /* Utilities.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Utilities.h; sourceTree = "<group>"; };
+		B945B64E131AAEB0007E59B9 /* Utilities.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Utilities.m; sourceTree = "<group>"; };
+		B9BE0976130B292600DA9B1B /* TrackParser.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TrackParser.h; sourceTree = "<group>"; };
+		B9BE0977130B292600DA9B1B /* TrackParser.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TrackParser.m; sourceTree = "<group>"; };
+		B9BE09C3130B2FE300DA9B1B /* LastFMTrack.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LastFMTrack.h; sourceTree = "<group>"; };
+		B9BE09C4130B2FE300DA9B1B /* LastFMTrack.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LastFMTrack.m; sourceTree = "<group>"; };
+		B9CC67DC1322F09A00CBAEA5 /* MBProgressHUD.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MBProgressHUD.h; sourceTree = "<group>"; };
+		B9CC67DD1322F09A00CBAEA5 /* MBProgressHUD.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MBProgressHUD.m; sourceTree = "<group>"; };
+		B9CC68921323030C00CBAEA5 /* Icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Icon.png; sourceTree = "<group>"; };
+		B9CC68A1132304E600CBAEA5 /* BackgroundFlip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = BackgroundFlip.png; sourceTree = "<group>"; };
+		B9CC68A41323066E00CBAEA5 /* btn_login.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = btn_login.png; sourceTree = "<group>"; };
+		B9E45B30131073DA00DCA284 /* Background.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Background.png; sourceTree = "<group>"; };
+		B9E45B32131073E100DCA284 /* Background@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Background@2x.png"; sourceTree = "<group>"; };
+		B9E45B7A13107BB900DCA284 /* CD_below.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = CD_below.png; sourceTree = "<group>"; };
+		B9E45B7C13107BB900DCA284 /* CD_overlay.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = CD_overlay.png; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1D60588F0D05DD3D006BFB54 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1D60589F0D05DD5A006BFB54 /* Foundation.framework in Frameworks */,
+				1DF5F4E00D08C38300B7A737 /* UIKit.framework in Frameworks */,
+				288765590DF743DE002DB57D /* CoreGraphics.framework in Frameworks */,
+				2880DEA310926BF800CC57B2 /* CoreData.framework in Frameworks */,
+				B93BFE31130878C400DC2780 /* CFNetwork.framework in Frameworks */,
+				B93BFE35130878DC00DC2780 /* MobileCoreServices.framework in Frameworks */,
+				B93BFE37130878DC00DC2780 /* SystemConfiguration.framework in Frameworks */,
+				B93BFE3D130878E400DC2780 /* libz.1.2.3.dylib in Frameworks */,
+				B93BFE6313087A1900DC2780 /* libxml2.2.7.3.dylib in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		080E96DDFE201D6D7F000001 /* Application Delegate */ = {
+			isa = PBXGroup;
+			children = (
+				1D3623240D0F684500981E51 /* Love_fmAppDelegate.h */,
+				1D3623250D0F684500981E51 /* Love_fmAppDelegate.m */,
+			);
+			name = "Application Delegate";
+			path = Classes;
+			sourceTree = "<group>";
+		};
+		19C28FACFE9D520D11CA2CBB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1D6058910D05DD3D006BFB54 /* Love.fm.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		281C6CD70DB2D82200F60ACC /* Flipside View */ = {
+			isa = PBXGroup;
+			children = (
+				289233AC0DB2D0DB0083E9F9 /* FlipsideViewController.h */,
+				289233AD0DB2D0DB0083E9F9 /* FlipsideViewController.m */,
+			);
+			name = "Flipside View";
+			sourceTree = "<group>";
+		};
+		289233A00DB2D0730083E9F9 /* Main View */ = {
+			isa = PBXGroup;
+			children = (
+				289233A80DB2D0DB0083E9F9 /* MainViewController.h */,
+				289233A90DB2D0DB0083E9F9 /* MainViewController.m */,
+			);
+			name = "Main View";
+			sourceTree = "<group>";
+		};
+		29B97314FDCFA39411CA2CEA /* CustomTemplate */ = {
+			isa = PBXGroup;
+			children = (
+				B945B5B4131A9FAF007E59B9 /* Global */,
+				B945B4FA131A9345007E59B9 /* EGOImage */,
+				B9E45B2F131073CF00DCA284 /* Images */,
+				B9BE096B130B27AD00DA9B1B /* Last.FM */,
+				B93BFE101308781400DC2780 /* ASIHTTP */,
+				289233A00DB2D0730083E9F9 /* Main View */,
+				281C6CD70DB2D82200F60ACC /* Flipside View */,
+				080E96DDFE201D6D7F000001 /* Application Delegate */,
+				29B97315FDCFA39411CA2CEA /* Other Sources */,
+				29B97317FDCFA39411CA2CEA /* Resources */,
+				29B97323FDCFA39411CA2CEA /* Frameworks */,
+				19C28FACFE9D520D11CA2CBB /* Products */,
+				B93BFE30130878C400DC2780 /* CFNetwork.framework */,
+				B93BFE34130878DC00DC2780 /* MobileCoreServices.framework */,
+				B93BFE36130878DC00DC2780 /* SystemConfiguration.framework */,
+				B93BFE3C130878E400DC2780 /* libz.1.2.3.dylib */,
+				B93BFE6213087A1900DC2780 /* libxml2.2.7.3.dylib */,
+			);
+			name = CustomTemplate;
+			sourceTree = "<group>";
+		};
+		29B97315FDCFA39411CA2CEA /* Other Sources */ = {
+			isa = PBXGroup;
+			children = (
+				32CA4F630368D1EE00C91783 /* Love_fm_Prefix.pch */,
+				29B97316FDCFA39411CA2CEA /* main.m */,
+			);
+			name = "Other Sources";
+			sourceTree = "<group>";
+		};
+		29B97317FDCFA39411CA2CEA /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				28193032112F806B00ECF9B4 /* Love_fm.xcdatamodeld */,
+				280E754A0DD40C5E005A515E /* FlipsideView.xib */,
+				280E754B0DD40C5E005A515E /* MainView.xib */,
+				280E754C0DD40C5E005A515E /* MainWindow.xib */,
+				8D1107310486CEB800E47090 /* Love_fm-Info.plist */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		29B97323FDCFA39411CA2CEA /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				1DF5F4DF0D08C38300B7A737 /* UIKit.framework */,
+				1D30AB110D05D00D00671497 /* Foundation.framework */,
+				288765580DF743DE002DB57D /* CoreGraphics.framework */,
+				2880DEA210926BF800CC57B2 /* CoreData.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		B93BFE101308781400DC2780 /* ASIHTTP */ = {
+			isa = PBXGroup;
+			children = (
+				B93BFE4A130879B400DC2780 /* Reachability.h */,
+				B93BFE4B130879B400DC2780 /* Reachability.m */,
+				B93BFE111308782500DC2780 /* ASIAuthenticationDialog.h */,
+				B93BFE121308782500DC2780 /* ASIAuthenticationDialog.m */,
+				B93BFE131308782500DC2780 /* ASICacheDelegate.h */,
+				B93BFE141308782500DC2780 /* ASIDataCompressor.h */,
+				B93BFE151308782500DC2780 /* ASIDataCompressor.m */,
+				B93BFE161308782500DC2780 /* ASIDataDecompressor.h */,
+				B93BFE171308782500DC2780 /* ASIDataDecompressor.m */,
+				B93BFE181308782500DC2780 /* ASIDownloadCache.h */,
+				B93BFE191308782500DC2780 /* ASIDownloadCache.m */,
+				B93BFE1A1308782500DC2780 /* ASIFormDataRequest.h */,
+				B93BFE1B1308782500DC2780 /* ASIFormDataRequest.m */,
+				B93BFE1C1308782500DC2780 /* ASIHTTPRequest.h */,
+				B93BFE1D1308782500DC2780 /* ASIHTTPRequest.m */,
+				B93BFE1E1308782500DC2780 /* ASIHTTPRequestConfig.h */,
+				B93BFE1F1308782500DC2780 /* ASIHTTPRequestDelegate.h */,
+				B93BFE201308782500DC2780 /* ASIInputStream.h */,
+				B93BFE211308782500DC2780 /* ASIInputStream.m */,
+				B93BFE221308782500DC2780 /* ASINetworkQueue.h */,
+				B93BFE231308782500DC2780 /* ASINetworkQueue.m */,
+				B93BFE241308782500DC2780 /* ASIProgressDelegate.h */,
+				B93BFE251308782500DC2780 /* ASIWebPageRequest.h */,
+				B93BFE261308782500DC2780 /* ASIWebPageRequest.m */,
+			);
+			name = ASIHTTP;
+			sourceTree = "<group>";
+		};
+		B945B4FA131A9345007E59B9 /* EGOImage */ = {
+			isa = PBXGroup;
+			children = (
+				B945B509131A941D007E59B9 /* EGOCache.m */,
+				B945B50A131A941D007E59B9 /* EGOCache.h */,
+				B945B4FE131A936F007E59B9 /* EGOImageLoader.h */,
+				B945B4FF131A936F007E59B9 /* EGOImageLoader.m */,
+				B945B500131A936F007E59B9 /* EGOImageLoadConnection.h */,
+				B945B501131A936F007E59B9 /* EGOImageLoadConnection.m */,
+				B945B4FB131A935C007E59B9 /* EGOImageView.h */,
+				B945B4FC131A935C007E59B9 /* EGOImageView.m */,
+			);
+			name = EGOImage;
+			sourceTree = "<group>";
+		};
+		B945B5B4131A9FAF007E59B9 /* Global */ = {
+			isa = PBXGroup;
+			children = (
+				B9CC67DC1322F09A00CBAEA5 /* MBProgressHUD.h */,
+				B9CC67DD1322F09A00CBAEA5 /* MBProgressHUD.m */,
+				B945B5B5131A9FBD007E59B9 /* GlobalVariables.h */,
+				B945B5B6131A9FBD007E59B9 /* GlobalVariables.m */,
+				B945B64D131AAEB0007E59B9 /* Utilities.h */,
+				B945B64E131AAEB0007E59B9 /* Utilities.m */,
+			);
+			name = Global;
+			sourceTree = "<group>";
+		};
+		B9BE096B130B27AD00DA9B1B /* Last.FM */ = {
+			isa = PBXGroup;
+			children = (
+				B9BE0976130B292600DA9B1B /* TrackParser.h */,
+				B9BE0977130B292600DA9B1B /* TrackParser.m */,
+				B9BE09C3130B2FE300DA9B1B /* LastFMTrack.h */,
+				B9BE09C4130B2FE300DA9B1B /* LastFMTrack.m */,
+				B92B09A9131311CF00331A1B /* InfoParser.h */,
+				B92B09AA131311CF00331A1B /* InfoParser.m */,
+			);
+			name = Last.FM;
+			sourceTree = "<group>";
+		};
+		B9E45B2F131073CF00DCA284 /* Images */ = {
+			isa = PBXGroup;
+			children = (
+				B9CC68A41323066E00CBAEA5 /* btn_login.png */,
+				B9CC68A1132304E600CBAEA5 /* BackgroundFlip.png */,
+				B9CC68921323030C00CBAEA5 /* Icon.png */,
+				B945B59A131A9E5F007E59B9 /* btn_love.png */,
+				B945B59B131A9E5F007E59B9 /* btn_refresh.png */,
+				B945B55D131A9890007E59B9 /* empty.png */,
+				B9E45B7A13107BB900DCA284 /* CD_below.png */,
+				B9E45B7C13107BB900DCA284 /* CD_overlay.png */,
+				B9E45B32131073E100DCA284 /* Background@2x.png */,
+				B9E45B30131073DA00DCA284 /* Background.png */,
+			);
+			name = Images;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1D6058900D05DD3D006BFB54 /* Love.fm */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1D6058960D05DD3E006BFB54 /* Build configuration list for PBXNativeTarget "Love.fm" */;
+			buildPhases = (
+				1D60588D0D05DD3D006BFB54 /* Resources */,
+				1D60588E0D05DD3D006BFB54 /* Sources */,
+				1D60588F0D05DD3D006BFB54 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Love.fm;
+			productName = Love.fm;
+			productReference = 1D6058910D05DD3D006BFB54 /* Love.fm.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		29B97313FDCFA39411CA2CEA /* Project object */ = {
+			isa = PBXProject;
+			buildConfigurationList = C01FCF4E08A954540054247B /* Build configuration list for PBXProject "Love.fm" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = English;
+			hasScannedForEncodings = 1;
+			knownRegions = (
+				English,
+				Japanese,
+				French,
+				German,
+				en,
+			);
+			mainGroup = 29B97314FDCFA39411CA2CEA /* CustomTemplate */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1D6058900D05DD3D006BFB54 /* Love.fm */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1D60588D0D05DD3D006BFB54 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				280E754D0DD40C5E005A515E /* FlipsideView.xib in Resources */,
+				280E754E0DD40C5E005A515E /* MainView.xib in Resources */,
+				280E754F0DD40C5E005A515E /* MainWindow.xib in Resources */,
+				B9E45B31131073DA00DCA284 /* Background.png in Resources */,
+				B9E45B33131073E100DCA284 /* Background@2x.png in Resources */,
+				B9E45B7D13107BB900DCA284 /* CD_below.png in Resources */,
+				B9E45B7F13107BB900DCA284 /* CD_overlay.png in Resources */,
+				B945B55E131A9890007E59B9 /* empty.png in Resources */,
+				B945B59C131A9E5F007E59B9 /* btn_love.png in Resources */,
+				B945B59D131A9E5F007E59B9 /* btn_refresh.png in Resources */,
+				B9CC68931323030C00CBAEA5 /* Icon.png in Resources */,
+				B9CC68A2132304E600CBAEA5 /* BackgroundFlip.png in Resources */,
+				B9CC68A51323066E00CBAEA5 /* btn_login.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1D60588E0D05DD3D006BFB54 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1D60589B0D05DD56006BFB54 /* main.m in Sources */,
+				1D3623260D0F684500981E51 /* Love_fmAppDelegate.m in Sources */,
+				289233AE0DB2D0DB0083E9F9 /* MainViewController.m in Sources */,
+				289233B00DB2D0DB0083E9F9 /* FlipsideViewController.m in Sources */,
+				28193033112F806B00ECF9B4 /* Love_fm.xcdatamodeld in Sources */,
+				B93BFE271308782500DC2780 /* ASIAuthenticationDialog.m in Sources */,
+				B93BFE281308782500DC2780 /* ASIDataCompressor.m in Sources */,
+				B93BFE291308782500DC2780 /* ASIDataDecompressor.m in Sources */,
+				B93BFE2A1308782500DC2780 /* ASIDownloadCache.m in Sources */,
+				B93BFE2B1308782500DC2780 /* ASIFormDataRequest.m in Sources */,
+				B93BFE2C1308782500DC2780 /* ASIHTTPRequest.m in Sources */,
+				B93BFE2D1308782500DC2780 /* ASIInputStream.m in Sources */,
+				B93BFE2E1308782500DC2780 /* ASINetworkQueue.m in Sources */,
+				B93BFE2F1308782500DC2780 /* ASIWebPageRequest.m in Sources */,
+				B93BFE4C130879B400DC2780 /* Reachability.m in Sources */,
+				B9BE0978130B292600DA9B1B /* TrackParser.m in Sources */,
+				B9BE09C5130B2FE300DA9B1B /* LastFMTrack.m in Sources */,
+				B92B09AB131311CF00331A1B /* InfoParser.m in Sources */,
+				B945B4FD131A935C007E59B9 /* EGOImageView.m in Sources */,
+				B945B502131A936F007E59B9 /* EGOImageLoader.m in Sources */,
+				B945B503131A936F007E59B9 /* EGOImageLoadConnection.m in Sources */,
+				B945B50B131A941D007E59B9 /* EGOCache.m in Sources */,
+				B945B5B7131A9FBD007E59B9 /* GlobalVariables.m in Sources */,
+				B945B64F131AAEB0007E59B9 /* Utilities.m in Sources */,
+				B9CC67DE1322F09A00CBAEA5 /* MBProgressHUD.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1D6058940D05DD3E006BFB54 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COPY_PHASE_STRIP = NO;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = Love_fm_Prefix.pch;
+				HEADER_SEARCH_PATHS = "${SDK_DIR}/usr/include/libxml2";
+				INFOPLIST_FILE = "Love_fm-Info.plist";
+				PRODUCT_NAME = Love.fm;
+			};
+			name = Debug;
+		};
+		1D6058950D05DD3E006BFB54 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COPY_PHASE_STRIP = YES;
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = Love_fm_Prefix.pch;
+				HEADER_SEARCH_PATHS = "${SDK_DIR}/usr/include/libxml2";
+				INFOPLIST_FILE = "Love_fm-Info.plist";
+				PRODUCT_NAME = Love.fm;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C01FCF4F08A954540054247B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_32_BIT)";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				GCC_C_LANGUAGE_STANDARD = c99;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				PREBINDING = NO;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		C01FCF5008A954540054247B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_32_BIT)";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				GCC_C_LANGUAGE_STANDARD = c99;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				OTHER_CFLAGS = "-DNS_BLOCK_ASSERTIONS=1";
+				PREBINDING = NO;
+				SDKROOT = iphoneos;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1D6058960D05DD3E006BFB54 /* Build configuration list for PBXNativeTarget "Love.fm" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1D6058940D05DD3E006BFB54 /* Debug */,
+				1D6058950D05DD3E006BFB54 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C01FCF4E08A954540054247B /* Build configuration list for PBXProject "Love.fm" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C01FCF4F08A954540054247B /* Debug */,
+				C01FCF5008A954540054247B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		28193032112F806B00ECF9B4 /* Love_fm.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				2880DEA010926BE500CC57B2 /* Love_fm.xcdatamodel */,
+			);
+			currentVersion = 2880DEA010926BE500CC57B2 /* Love_fm.xcdatamodel */;
+			path = Love_fm.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = 29B97313FDCFA39411CA2CEA /* Project object */;
+}
