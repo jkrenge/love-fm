@@ -215,7 +215,8 @@ $("login").onsubmit = e => {
 // The zoom is snapped so one point is a whole number n of device pixels; n = 1 is already a 2011 screen.
 const phone = document.querySelector(".phone");
 function fit() {
-  const n = Math.max(1, Math.round(devicePixelRatio * Math.min(2, (innerHeight - 170) / 710)));
+  // Round down so the phone always fits the window; never below life size.
+  const n = Math.max(Math.round(devicePixelRatio), Math.floor(devicePixelRatio * Math.min(1.5, (innerHeight - 170) / 710)));
   phone.style.zoom = n / devicePixelRatio;
   let offs = "", nodes = "";
   for (let k = 0; k < n * n; k++) {
