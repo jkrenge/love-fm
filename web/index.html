@@ -18,17 +18,29 @@
   footer { max-width: 340px; text-align: center; }
 
   /* The phone: a 320×480 point screen, exactly the original layout frames. */
-  .phone { padding: 14px; border-radius: 34px; background: #111; box-shadow: 0 20px 50px rgba(0,0,0,.25); }
-  @media (min-height: 900px) and (min-width: 560px) { .phone { zoom: 1.4; } }
+  /* iPhone 4 body, proportions taken from the 2011 simulator screenshot. */
+  .phone { position: relative; padding: 108px 18px 112px; border: 4px solid #c4c6c9; border-radius: 58px;
+    background: #0b0b0c; box-shadow: 0 20px 50px rgba(0,0,0,.25), inset 0 0 0 2px #2a2a2c; }
+  .phone::before { content: ""; position: absolute; top: 58px; left: 50%; width: 62px; height: 10px; margin-left: -31px;
+    border-radius: 5px; background: #2b2b2e; }
+  .phone::after { content: ""; position: absolute; top: 57px; left: 50%; width: 12px; height: 12px; margin-left: -62px;
+    border-radius: 50%; background: #1a1c26; box-shadow: inset 0 0 0 2px #26262a; }
+  .home { position: absolute; bottom: 24px; left: 50%; width: 64px; height: 64px; margin-left: -32px; border-radius: 50%;
+    background: radial-gradient(#101012, #1e1e21); box-shadow: inset 0 0 0 1px #2e2e31; display: grid; place-items: center; }
+  .home::after { content: ""; width: 20px; height: 20px; border: 2px solid #8a8a8e; border-radius: 5px; }
+  /* 2011 mode: sample one colour per point, like the 320×480 non-Retina screen. */
+  .lores .screen { filter: url(#pix); }
+  .toggle { display: flex; gap: 8px; align-items: center; font-size: 13px; color: #3c3c43; }
   .screen { position: relative; width: 320px; height: 480px; overflow: hidden; background: #000;
     font-family: Helvetica, Arial, sans-serif; color: #fff; perspective: 900px; }
-  .statusbar { position: absolute; inset: 0 0 auto 0; height: 20px; z-index: 5; background: #000;
+  .statusbar { position: absolute; inset: 0 0 auto 0; height: 20px; z-index: 5; background: linear-gradient(#eef0f3, #a7b0bb);
     display: flex; justify-content: space-between; align-items: center; padding: 0 6px;
-    font: bold 12px Helvetica, Arial, sans-serif; color: #d8d8d8; }
+    font: bold 13px Helvetica, Arial, sans-serif; color: #000; text-shadow: 0 1px 0 rgba(255,255,255,.6); }
+  .battery { width: 22px; height: 10px; border: 1px solid #333; border-radius: 2px; background: linear-gradient(#b5f08a, #4fb81f); }
   .flipper { position: absolute; inset: 20px 0 0 0; transform-style: preserve-3d; transition: transform .75s ease-in-out; }
   .flipped .flipper { transform: rotateY(180deg); }
   .face { position: absolute; inset: 0; backface-visibility: hidden; }
-  .front { background: url(bg.png) 0 -20px / 320px 480px; }
+  .front { background: url(bg.png) 0 -10px / 320px 480px; }
   .back { background: url(BackgroundFlip.png) 0 0 / 320px 480px; transform: rotateY(180deg); }
   @media (prefers-reduced-motion: reduce) { .flipper { transition: none; } }
 
@@ -45,8 +57,8 @@
   .round { top: 334px; width: 80px; height: 80px; }
   .round:active { opacity: .6; }
   .round img { display: block; }
-  #info { left: 282px; top: 421px; width: 18px; height: 19px; border: 1.5px solid #fff; border-radius: 50%;
-    font: italic bold 13px/15px Georgia, serif; opacity: .85; }
+  #info { left: 282px; top: 421px; width: 18px; height: 19px; border-radius: 50%; background: #fff; color: #222;
+    font: italic bold 14px/19px Georgia, serif; }
   /* 44px hit area around the 18px info button */
   #info::after { content: ""; position: absolute; inset: -13px; }
 
@@ -87,7 +99,7 @@
 
 <main class="phone">
   <div class="screen" id="screen">
-    <div class="statusbar" aria-hidden="true"><span>Carrier</span><span id="clock"></span><span>100%</span></div>
+    <div class="statusbar" aria-hidden="true"><span>Carrier</span><span id="clock"></span><span class="battery"></span></div>
     <div class="flipper">
       <section class="face front" id="front" aria-label="Now playing">
         <div class="abs lbl" id="interpret"></div>
@@ -120,7 +132,11 @@
       </div>
     </div>
   </div>
+  <div class="home" aria-hidden="true"></div>
 </main>
+
+<label class="toggle"><input type="checkbox" id="lores" checked> 2011 screen (non-Retina, 163 ppi)</label>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><filter id="pix" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"></filter></svg>
 
 <footer>Last.fm is simulated: nothing leaves this page, and any username logs in. Tap the <em>i</em> to log in, then refresh and love.</footer>
 
@@ -194,6 +210,24 @@ $("login").onsubmit = e => {
     flip(false); refresh();
   }, 1200);
 };
+
+// 2011 mode: keep the top-left device pixel of every point, then copy it across the point's n×n block.
+// The zoom is snapped so one point is a whole number n of device pixels; n = 1 is already a 2011 screen.
+const phone = document.querySelector(".phone");
+function fit() {
+  const n = Math.max(1, Math.round(devicePixelRatio * Math.min(2, (innerHeight - 170) / 710)));
+  phone.style.zoom = n / devicePixelRatio;
+  let offs = "", nodes = "";
+  for (let k = 0; k < n * n; k++) {
+    offs += `<feOffset in="s" dx="${k % n / n}" dy="${Math.floor(k / n) / n}" result="o${k}"/>`;
+    nodes += `<feMergeNode in="o${k}"/>`;
+  }
+  $("pix").innerHTML = `<feFlood width="${1 / n}" height="${1 / n}"/><feComposite width="1" height="1"/><feTile result="g"/>` +
+    `<feComposite in="SourceGraphic" in2="g" operator="in" result="s"/>${offs}<feMerge>${nodes}</feMerge>`;
+  phone.classList.toggle("lores", $("lores").checked && n > 1);
+}
+fit(); addEventListener("resize", fit);
+$("lores").onchange = fit;
 
 const tick = () => $("clock").textContent = new Date().toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
 tick(); setInterval(tick, 30000);
