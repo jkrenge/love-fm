@@ -12,7 +12,7 @@ Screenshots are from the web rebuild, which uses the app's original images and l
 
 ## Try it
 
-**[Open the web rebuild](https://claude.ai/artifact/CZunWYSj48uPnBdrh4hbUs)**
+**[Open the web rebuild](https://claude.ai/artifact/YcAKp24JAsGqvVZgeL7aCC)**
 
 Last.fm is simulated there: nothing leaves the page and any username logs in. Tap the *i* to log in, then refresh and love.
 
